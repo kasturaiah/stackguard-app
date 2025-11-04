@@ -1,0 +1,77 @@
+/* ConfigPage.css */
+.config-container {
+  display: flex;                /* Two-column flex layout:contentReference[oaicite:11]{index=11} */
+  height: 100vh;
+}
+
+/* Left column (placeholder image) */
+.left-column {
+  flex: 1;
+  background: #f5f5f5;          /* light background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.left-column img {
+  max-width: 80%;
+  max-height: 80%;
+  object-fit: contain;
+}
+
+/* Right column (form card) */
+.right-column {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* The white form card styling */
+.form-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-card h2 {
+  margin-top: 0;
+}
+.form-card p {
+  margin-bottom: 1rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  resize: none;                 /* prevent resizing for consistent look */
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #0056b3;
+}
+
+/* Error message styling */
+.error {
+  margin-top: 0.5rem;
+  color: red;
+}

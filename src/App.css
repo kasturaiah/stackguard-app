@@ -1,38 +1,103 @@
-.App {
+body {
+  background: #191b1e;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 24px rgba(0,0,0,0.11);
+  padding: 40px 36px;
+  max-width: 420px;
+  width: 100%;
+}
+
+.stackguard-logo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.stackguard-logo img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.heading {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: #343a40;
+  margin-bottom: 8px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.subheading {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 28px;
+  text-align: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+form input {
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #e3e4e8;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9fafb;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+form input:focus {
+  border-color: #7e3af2;
+  outline: none;
+  background: #fff;
 }
 
-.App-link {
-  color: #61dafb;
+button {
+  width: 100%;
+  background-color: #7e3af2;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 0;
+  border: none;
+  border-radius: 8px;
+  margin-top: 6px;
+  font-size: 1rem;
+  transition: background 0.16s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+button:hover,
+button:focus {
+  background-color: #642bc5;
+}
+
+.extra-links {
+  text-align: center;
+  margin-top: 14px;
+  color: #7e3af2;
+  font-size: 0.99rem;
+}
+
+.error {
+  color: #c81e1e;
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 20px 10px;
+    max-width: 97vw;
   }
 }
