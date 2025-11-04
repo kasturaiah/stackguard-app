@@ -1,70 +1,80 @@
-# Getting Started with Create React App
+# Stackguard Frontend Authentication App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is a React-based frontend for a secure authentication flow inspired by the Stackguard design. It includes signup, signin, configuration key verification, and a protected dashboard page. Fully responsive and styled to match the provided Figma layout.
 
-## Available Scripts
+## 🔧 Tech Stack
 
-In the project directory, you can run:
+* React (Create React App)
+* React Router DOM
+* Custom CSS (responsive layout)
+* Context API for Auth
 
-### `npm start`
+## 📂 Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```
+src/
+├── components/
+│   └── ProtectedRoute.js
+├── context/
+│   └── AuthContext.js
+├── pages/
+│   ├── SignupPage.js
+│   ├── SigninPage.js
+│   ├── ConfigPage.js
+│   └── DashboardPage.js
+├── styles/
+│   ├── AuthLayout.css
+│   └── globals.css
+├── App.js
+└── index.js
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧭 Pages and Flow
 
-### `npm test`
+1. **Signup Page (default route)**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+   * Collects first name, last name, email, password.
+   * Responsive layout (2-column desktop, stacked mobile).
 
-### `npm run build`
+2. **Signin Page**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+   * Validates email/password via mock context.
+   * On success → navigates to config page.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. **Configuration Page**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+   * Enter a public key (between 100 and 1000).
+   * Must match the random key stored in context to proceed.
 
-### `npm run eject`
+4. **Dashboard Page**
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+   * Private page accessible only after auth and config.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠 Setup and Run
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+git clone <repo-url>
+cd stackguard-auth-app
+npm install
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🚀 Deployment
 
-## Learn More
+This project can be deployed to Vercel or Netlify easily.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## ✅ Features
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+* Responsive form layout
+* Public and protected routes
+* Basic form validation
+* Custom authentication context
 
-### Code Splitting
+## 🔐 Auth Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+* No real backend – uses in-memory mock auth.
+* Extend with API integration or Firebase/Auth0 for production.
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Made with ❤️ for the Stackguard UI challenge.
